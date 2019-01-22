@@ -1,7 +1,5 @@
-Home
-
-Capabilities
-
-How to use 
-
-FAQ
+* Home
+  * Purpose
+  * Capabilities
+* How to use 
+* FAQ
